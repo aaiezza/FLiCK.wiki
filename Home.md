@@ -1,2 +1,2 @@
 Welcome to the FLiCK wiki!
-Post bugs here please. =D
+Depending on interest, I will post better instructions here if they are necessary. =D
